@@ -52,3 +52,17 @@
 ![Instalación P.4](https://github.com/leosaq/Taller0001/blob/main/Python%20P.4.png?raw=true)
 * Cerrar la ventana que indica que Python se ha terminado de instalar 
 ## Instalacion de Sublimetext
+![Inst p1](https://github.com/leosaq/Taller0001/blob/main/Sublime%20P.1.png?raw=true)
+* Descargar el instalador 
+
+![Ins p2](https://github.com/leosaq/Taller0001/blob/main/Sublime%20P.2.png?raw=true)
+* Marcar la dirección en donde queremos que se instale 
+
+![inst p3 ](https://github.com/leosaq/Taller0001/blob/main/Sublime%20P.3.png?raw=true)
+* Marcar que se añada al menú de búsqueda
+
+![inst p4](https://github.com/leosaq/Taller0001/blob/main/Sublime%20P.4.png?raw=true) 
+* Aceptar las direcciones de instalación 
+
+![inst p5](https://github.com/leosaq/Taller0001/blob/main/Sublime%20P.5.png?raw=true)
+* Cerrar la ventana que indica que se ha descargado con éxito 
