@@ -51,6 +51,21 @@
 
 ![Instalación P.4](https://github.com/leosaq/Taller0001/blob/main/Python%20P.4.png?raw=true)
 * Cerrar la ventana que indica que Python se ha terminado de instalar 
+
+![py 1](https://github.com/leosaq/Taller0001/blob/main/Py%201.png?raw=true)
+* Descargar el instalador de Pycharm 
+
+![py 2](https://github.com/leosaq/Taller0001/blob/main/Py%202.png?raw=true)
+* Aceptar la guía de instalación 
+
+![py 3](https://github.com/leosaq/Taller0001/blob/main/PY%203.png?raw=true)
+* Aceptar y especificar el destino de instalación 
+
+![py 4](https://github.com/leosaq/Taller0001/blob/main/PY%204.png?raw=true)
+* Esperar a que se descompriman los archivos 
+
+![py 5](https://github.com/leosaq/Taller0001/blob/main/P%205.png?raw=true)
+* Reiniciar el dispositivo para finalizar la instalación 
 ## Instalacion de Sublimetext
 ![Inst p1](https://github.com/leosaq/Taller0001/blob/main/Sublime%20P.1.png?raw=true)
 * Descargar el instalador 
